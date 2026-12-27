@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.dcm
+*.zip
+*.tar
+*.gz
+rsna_data/
+*.ipynb
+.env
+kaggle.json
